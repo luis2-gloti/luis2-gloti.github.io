@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q-BEA | Soluciones de IA, Código y Automatización</title>
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --bg-card: #1e293b;
+            --accent: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--text-main);
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .hero {
+            max-width: 800px;
+            margin: 4rem auto;
+            text-align: center;
+            padding: 0 1rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+        }
+
+        .cta-btn {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.8rem 2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: transform 0.2s, background-color 0.2s;
+            display: inline-block;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            background-color: #7dd3fc;
+        }
+
+        .services {
+            max-width: 1100px;
+            margin: 4rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background-color: var(--bg-card);
+            padding: 2.5rem;
+            border-radius: 8px;
+            border: 1px solid #334155;
+            transition: border-color 0.3s;
+        }
+
+        .card:hover {
+            border-color: var(--accent);
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .about-preview {
+            max-width: 1100px;
+            margin: 6rem auto;
+            padding: 3rem 2rem;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-radius: 12px;
+            border: 1px solid #334155;
+            text-align: center;
+        }
+
+        .about-preview h2 {
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+
+        .about-preview p {
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto 1.5rem auto;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 1rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid #1e293b;
+            margin-top: 6rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Q-<span>BEA</span></div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Llevamos tu negocio al siguiente nivel con <span>IA y Automatización</span></h1>
+            <p>Desarrollo de software ágil, auditorías de seguridad y sistemas inteligentes diseñados para optimizar tus procesos y multiplicar tu velocidad.</p>
+            <a href="mailto:tu-correo@dominio.com" class="cta-btn">Contactar ahora</a>
+        </section>
+
+        <section class="services">
+            <div class="card">
+                <h3>Inteligencia Artificial</h3>
+                <p>Integración de agentes autónomos y lógica avanzada de IA para optimizar la toma de decisiones y automatizar tareas complejas en tu entorno local o en la nube.</p>
+            </div>
+            <div class="card">
+                <h3>Visión Artificial y Control</h3>
+                <p>Desarrollo de sistemas a medida para el reconocimiento, conteo automatizado de objetos y auditoría visual inteligente orientada a comercios y empresas.</p>
+            </div>
+            <div class="card">
+                <h3>Código y Ciberseguridad</h3>
+                <p>Estructuras de software rápidas, limpias y protegidas. Analizamos tus sistemas para garantizar un entorno robusto frente a vulnerabilidades.</p>
+            </div>
+        </section>
+
+        <section class="about-preview">
+            <h2>Soluciones respaldadas por la experiencia</h2>
+            <p>En Q-BEA no vendemos humo digital. Combinamos décadas de conocimiento técnico profundo en sistemas y hardware con las herramientas de software e Inteligencia Artificial más avanzadas del mercado actual.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Q-BEA. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
